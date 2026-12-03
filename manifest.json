@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "選択範囲を CSV・TSV に保存",
+  "version": "1.0.0",
+  "description": "Google スプレッドシートで選択したセルをファイルとして保存します。",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_popup": "popup.html", "default_title": "選択範囲を書き出す" }
+}
